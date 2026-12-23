@@ -1,8 +1,6 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import App from './Works';
-import {ThemeProvider} from './Theme';
-import './styles.css';
-import './readability.css';
-import './theme.css';
-ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><ThemeProvider><App/></ThemeProvider></React.StrictMode>);
+import {StrictMode} from 'react';
+import {createRoot} from 'react-dom/client';
+// vite.config.mjs elige la aplicación: la actual o, en modo «reunion», el caso anterior.
+import {App} from '#aplicacion';
+
+createRoot(document.getElementById('root')!).render(<StrictMode><App/></StrictMode>);
