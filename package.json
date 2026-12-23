@@ -1,15 +1,16 @@
 {
   "name": "trazal-mockup",
-  "version": "0.1.0",
+  "version": "0.10.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5175",
     "build": "tsc -b && vite build && node scripts/portable.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 5175",
-    "test": "node --test src/core.test.mjs src/project-core.test.mjs src/workspace-core.test.mjs"
+    "test": "node --test \"src/**/*.test.*\""
   },
   "dependencies": {
+    "fflate": "0.8.3",
     "lucide-react": "^1.31.0",
     "react": "19.2.6",
     "react-dom": "19.2.6",
